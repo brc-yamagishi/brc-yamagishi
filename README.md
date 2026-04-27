@@ -1,6 +1,6 @@
 <!-- 1. GitHub usernameを変更 -->
 <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=username" />
+  <img src="https://komarev.com/ghpvc/?username=brc-yamagishi" />
 </div>
 
 
@@ -16,7 +16,7 @@
 <!-- ライトモード：theme=light, ダークモード：theme=dark -->
 <!-- アイコンの選択肢一覧：https://arc.net/l/quote/zizyykfh -->
 ## 🌱 Skills
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,react,next,python,fastapi,docker,terraform,aws" />
+<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=aws,bash,c,css,docker,git,github,gmail,html,idea,ai,java,js,linux,md,mysql,nginx,nodejs,npm,obsidian,perl,postgres,py,regex,ruby,scala,terraform,ubuntu,vim,vscode,windows,wordpress" />
 <br>
 
 
